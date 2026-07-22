@@ -1,0 +1,757 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+    font-family:Playfair Display;
+}
+
+/* start of the hero section */
+.hero-container{
+    width:100%;
+    height:150vh;
+    background-image:url(../img/banner_bg.png);
+    background-size: cover;
+    background-position:center left;
+    background-repeat: no-repeat;
+
+}
+.hero-container .nav-bar{
+    width:100%;
+    display: flex;
+    justify-content: space-evenly;
+    padding-block: 30px;
+    position: fixed;
+    z-index: 2;
+}
+.hero-container .nav-bar .nav-links ul{
+    list-style: none;
+    display: flex;
+    gap:50px;
+}
+.hero-container .nav-bar .nav-links ul li a{
+    text-decoration: none;
+    color:#242429;
+    font-size: 14px;
+    font-weight: 400;
+    transition: all 1s;
+}
+.hero-container .nav-bar .nav-links ul li a:hover{
+    color:#0065E1
+}
+.hero-container .nav-bar .nav-button button{
+    padding:18px 50px;
+    border:none;
+    border-radius: 5px;
+    background-image: linear-gradient(to right, #649bff 0%, #0070fa 51%, #649bff 100%);
+    background-size: 200% auto;
+    color: white;
+    transition: all .4s ease;
+    font-size: 14px;
+    font-weight: 600;
+    
+}
+.hero-container .nav-bar .nav-button button:hover{
+    background-position: right center;
+    cursor: pointer;
+}
+.hero-container .hero-flex{
+    width:100%;
+    display: flex;
+    justify-content: center;
+    padding: 200px 210px;
+    gap:35px;
+}
+.hero-container .hero-flex .hero-text{
+    padding-top: 140px;
+    width:40%;
+}
+.hero-container .hero-flex .hero-text #top-par{
+    color:#242429;
+    font-size: 14px;
+    font-weight: 550;
+    text-transform: uppercase;
+}
+.hero-container .hero-flex .hero-text h1{
+    color:#242429;
+    font-size: 60px;
+    font-weight: 700;
+}
+.hero-container .hero-flex .hero-text #bottom-par{
+    color:#242429;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 30px;
+    padding:10px 0px 50px 0px;
+}
+.hero-container .hero-flex .hero-text button{
+    padding:18px 50px;
+    border:none;
+    border-radius: 5px;
+    background-image: linear-gradient(to right, #649bff 0%, #0070fa 51%, #649bff 100%);
+    background-size: 200% auto;
+    color: white;
+    transition: all .4s ease;
+    font-size: 14px;
+    font-weight: 600;
+
+}
+.hero-container .hero-flex .hero-text button:hover{
+    background-position: right center;
+    cursor: pointer;
+}
+.hero-container .hero-flex .hero-svg{
+    width:60%;
+}
+.hero-container .hero-flex .hero-svg img{
+    width:100%;
+    display: block;
+}
+
+/* end of the hero section */
+
+/* start of the about section */
+.about-container{
+    width:100%;
+    display: flex;
+    gap:50px;
+}
+.about-container .about-svg{
+    width:60%;
+    background-image: url(../img/about_bg.png);
+    background-position: top center;
+    background-size:cover;
+    background-repeat: no-repeat;
+    padding:50px 200px;
+}
+.about-container .about-text{
+    width:30%;
+}
+.about-container .about-text .about-icons{
+    width:100%;
+    display: flex;
+    
+}
+.about-container .about-text h2{
+    color:#242429;
+    font-size: 42px;
+    font-weight: 600;
+    padding:20px 0px 20px 0px;
+}
+.about-container .about-text p{
+    color: #888888;
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    line-height: 30px;
+    padding-bottom: 40px;
+
+}
+.about-container .about-text button{
+    padding:18px 50px;
+    border:none;
+    border-radius: 5px;
+    background-image: linear-gradient(to right, #649bff 0%, #0070fa 51%, #649bff 100%);
+    background-size: 200% auto;
+    color: white;
+    transition: all .4s ease;
+    font-size: 14px;
+    font-weight: 600;
+}
+.about-container .about-text button:hover{
+    background-position: right center;
+    cursor: pointer;
+}
+.about-container .about-text .about-icons .about-icon{
+    display: flex;
+    padding:100px 0px;
+    gap:50px;
+    text-align: center;
+}
+
+.about-container .about-text .about-icons .about-icon .about-line{
+    width:1px;
+    height:100px;
+    background-color: rgba(223, 223, 223, 0.674);
+}
+.about-container .about-text .about-icons .about-icon img{
+    width: 55%;
+    height:55%;
+}
+.about-container .about-text .about-icons .about-icon  div p{
+    color:#242429;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+/* end of the about section */
+
+/* start of the services section */
+.services-container{
+    width:100%;
+}
+.services-container h2{
+    color:#242429;
+    font-size: 48px;
+    font-weight: 700;
+    text-align: center;
+    padding-block: 100px;
+}
+.services-container .service-flex{
+    display: flex;
+    padding:30px 200px;
+    gap:50px;
+}
+.services-container .services-cards{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+}
+.services-container .services-cards .services-card{
+    width:100%;
+    display: flex;
+    flex-direction: column;
+}
+.services-container .services-cards .services-card .img-text-service{
+    display: flex;
+
+}
+.services-container .services-cards .services-card .img-text-service div h3{
+    color:#242429;
+    font-size: 20px;
+    font-weight: 600;
+    margin-top: 10px;
+    padding:0px 20px
+}
+.services-container .services-cards .services-card  div p{
+    color:#7F7F7F;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 25px;
+    padding-block: 20px;
+}
+
+.services-container .services-cards .services-card .img-text-service .service-img-container{
+    width:50px;
+    height:50px;
+    border-radius: 50%;
+    background-color:#F0F4F6;
+    position: relative;
+
+}
+.services-container .services-cards .services-card .img-text-service .service-img-container img{
+    width:30px;
+    height: 30px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+.services-container .services-cards .services-card  img{
+    width:20%;
+    height:20%;
+}
+
+/* end of the services section */
+
+/* start of the department section */
+.department-container{
+    width:100%;
+}
+.department-container .department-cards{
+    width:80%;
+    background-color: white;
+    padding: 50px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:30px;
+    position: relative;
+    /* top:200px; */
+    margin-bottom: -250px;
+    z-index: 1;
+    
+}
+.department-container  h2{
+    color:#242429;
+    font-size: 44px;
+    font-weight: 700;
+    text-align: center;
+    padding-block: 50px;
+
+}
+.department-container .department-cards .department-col1,
+.department-container .department-cards .department-col2{
+    display: flex;
+    flex-direction: column;
+    gap:50px;
+}
+.department-container .department-cards .department-card{
+    width:400px;
+    height: 250px;
+    border: 1px solid rgba(211, 211, 211, 0.596);
+    position: relative;
+    text-align: center;
+    padding:50px 40px;
+    transition: all 0.5s;
+}
+.department-container .department-cards .department-card h3{
+    color:#242429;
+    font-size: 22px;
+    font-weight: 500;
+    transition: all 0.5s 0.2s;
+
+}
+
+.department-container .department-cards .department-card p{
+    color:#7F7F7F;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 30px;
+    transition: all 0.5s 0.2s;
+
+}
+.department-container .department-cards .department-card .department-img-container{
+    width:50px;
+    height:50px;
+    border-radius: 50%;
+    background-color:#F0F4F6;
+    position:absolute;
+    top:0;
+    left:50%;
+    transform: translate(-50%,-50%);
+}
+.department-container .department-cards .department-card .department-img-container img{
+    width:30px;
+    height: 30px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.department-container .department-cards .department-card:hover{
+    background-color: #0065E1;
+}
+.department-container .department-cards .department-card:hover h3{
+    color: white;
+}
+.department-container .department-cards .department-card:hover p{
+    color: white;
+}
+
+.department-container .department-bg{
+    width:100%;
+    height: 70vh;
+    background:linear-gradient( rgba(28,25,171,.8),rgba(28,25,171,.8)), url(../img/review_bg.png);
+    position: relative;
+    z-index: -1;
+}
+
+/* end of the department section */
+
+/* start of the doctors section */
+.doctors-container{
+    width:100%;
+    padding:150px 300px;
+}
+.doctors-container h2{
+    color:#242429;
+    font-size: 48px;
+    font-weight: 700;
+    text-align: center;
+    padding-block: 20px;
+
+}
+.doctors-container p{
+    color:#7F7F7F;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+    padding-bottom: 100px;
+
+}
+.doctors-container .doctors-cards{
+    /* width:80%; */
+    display: flex;
+    justify-content: center;
+    gap:30px;
+}
+.doctors-container .doctors-cards .doctors-card{
+    position: relative;
+}
+
+.doctors-container .doctors-cards .doctors-card h3{
+    color:#242429;
+    font-size: 22px;
+    font-weight: 700;
+    text-align: left;
+    padding:30px 0px 10px 0px;
+    transition: all 0.5s;
+}
+.doctors-container .doctors-cards .doctors-card p{
+    color:#888888;
+    font-size: 16px;
+    font-weight: 400;
+    text-align: left;
+}
+.doctors-container .doctors-cards .doctors-card .doctors-icons{
+    width:50px;
+    background-color:rgba(255, 255, 255, 0.838);
+    position: absolute;
+    top:40%;
+    left: 95%;
+    transform: translate(-20%,-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:20px;
+    padding:35px;
+    opacity: 0;
+    transition: all 0.5s  ease;
+}
+.doctors-container .doctors-cards .doctors-card .doctors-icons i{
+    font-size: 14px;
+    font-weight: 400;
+    transition: all 0.5s;
+}
+.doctors-container .doctors-cards .doctors-card .doctors-icons i:hover{
+    color:#0065E1;
+    cursor: pointer;
+}
+.doctors-container .doctors-cards .doctors-card:hover .doctors-icons{
+    opacity: 1;
+    transform: translate(-50%,-50%);
+}
+.doctors-container .doctors-cards .doctors-card:hover h3{
+    color:#0065E1;
+}
+/* end of the doctors section */
+/* start of the appointment section */
+.appointment-container{
+    width:100%;
+    background:linear-gradient(  rgba(28,25,171,.8),rgba(28,25,171,.8)), url(../img/reservation_bg.png);
+    background-position: center;
+    background-size: cover;
+}
+.appointment-container .appointment-flex{
+    width:80%;
+    display: flex;
+    justify-content: center;
+    padding-left:200px;
+    gap:30px
+}
+.appointment-container .appointment-flex .appointment-text h2{
+    color: white;
+    font-size: 24px;
+    font-weight: 600;
+    padding:100px 0px 30px 0px
+}
+.appointment-container .appointment-flex .appointment-text form input,
+.appointment-container .appointment-flex .appointment-text form select{
+    border:1px solid white;
+    background-color: transparent;
+    color: white;
+    width:300px;
+    height:50px;
+    padding:15px
+}
+.appointment-container .appointment-flex .appointment-text form textarea{
+    border:1px solid white;
+    background-color: transparent;
+    color: white;
+    width:610px;
+    height:150px;
+    padding:15px;
+    margin-bottom: 20px;
+
+}
+.appointment-container .appointment-flex .appointment-text form input::placeholder,
+.appointment-container .appointment-flex .appointment-text form textarea::placeholder{
+    color: white;
+    font-size: 14px;
+    font-weight: 400;
+}
+.appointment-container .appointment-flex .appointment-text form select option{
+    color: black;
+    background-color: white;
+}
+.appointment-container .appointment-flex .appointment-text form select{
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    padding-right: 45px; 
+}
+.appointment-container .appointment-flex .appointment-text form select[name="services"]{
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='gray' viewBox='0 0 16 16'><path d='M8 11L2 5h12z'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    background-size: 14px;
+}
+
+.appointment-container .appointment-flex .appointment-text form select[name="time"]{
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='white' viewBox='0 0 16 16'><path d='M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71V3.5z'/><path d='M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0z'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    background-size: 18px;
+}
+.appointment-container .appointment-flex .appointment-text form .form-flex1{
+    display: flex;
+    gap:10px;
+    padding:20px 0px;
+}
+.appointment-container .appointment-flex .appointment-text form .form-flex2{
+    display: flex;
+    gap:10px;
+    padding:20px 0px;
+
+}
+
+.appointment-container .appointment-flex .appointment-text form button{
+    padding:18px 50px;
+    border:none;
+    border-radius: 5px;
+    background-image: linear-gradient(to right, #649bff 0%, #0070fa 51%, #649bff 100%) ;
+    background-size: 200% auto;
+    color: white;
+    transition: all .4s ease;
+    font-size: 14px;
+    font-weight: 600;
+}
+.appointment-container .appointment-flex .appointment-text form button:hover{
+    background-position: center right;
+    cursor: pointer;
+}
+
+.appointment-container .appointment-flex .appointment-img img{
+    display: block;
+}
+
+/* end of the appointment section */
+/* start of the blog section */
+.blog-container{
+    width:80%;
+    /* background-color: aqua; */
+    margin: auto;
+}
+.blog-container h2{
+    text-align: center;
+    color:#242429;
+    font-size: 48px;
+    font-weight: 700;
+    padding-block: 50px;
+}
+.blog-cards{
+    width:100%;
+    display: flex;
+    gap:30px;
+    padding:50px 30px;
+}
+.blog-cards .blog-card{
+    width:50%;
+    height:auto;
+}
+.blog-cards .blog-card img{
+    width:100%;
+    display: block  ;
+}
+.blog-cards .blog-card .blog-text-card{
+    width:100%;
+    border:1px solid lightgray;
+    border-bottom-left-radius:5px;
+    border-bottom-right-radius: 5px;
+    padding:50px 30px;
+    border-top: none;
+
+}
+.blog-cards .blog-card .blog-text-card p{
+    color:#242429;
+    font-size:24px;
+    font-weight: 700;
+    transition: all 1s;
+    padding-block: 20px;
+}
+.blog-cards .blog-card .blog-text-card p:hover{
+    color:#0065E1;
+    cursor: pointer;
+}
+.blog-cards .blog-card .blog-text-card span{
+color:#8A8A8A;
+font-size: 14px;
+font-weight: 400;
+text-transform: uppercase;
+padding-right: 30px ;
+}
+.blog-cards .blog-card .blog-text-card img,i{
+    width:15px;
+    height:15px;
+    display: inline;
+    margin-right: 5px;
+    
+}
+/* end of the blog section */
+
+/* start of the footer section */
+footer .footer-container{
+    width:100%;
+    display: flex;
+    flex-direction: column;
+}
+footer .footer-container .top-footer{
+    width: 100%;
+    background-color: #F4F7F8;
+    display: flex;
+    justify-content: space-around;
+    padding: 100px 150px;
+    gap: 20px;
+}
+
+footer .footer-container .top-footer .footer-col h4{
+    color:#242429;
+    font-size: 20px;
+    font-weight: 700;
+    padding-bottom: 25px;
+}
+
+footer .footer-container .top-footer .footer-col ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+footer .footer-container .top-footer .footer-col ul li{
+    color:#888888;
+    font-size: 15px;
+    padding-bottom: 15px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+footer .footer-container .top-footer .footer-col ul li:hover{
+    color:#0065E1;
+}
+
+footer .footer-container .top-footer .footer-about{
+    max-width: 260px;
+}
+
+footer .footer-container .top-footer .footer-logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 20px;
+}
+
+footer .footer-container .top-footer .footer-logo img{
+    width: 100px;
+}
+
+footer .footer-container .top-footer .footer-logo h3{
+    color:#242429;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+footer .footer-container .top-footer .footer-about p{
+    color:#888888;
+    font-size: 15px;
+    line-height: 30px;
+    padding-bottom: 20px;
+}
+
+footer .footer-container .top-footer .footer-social-icons{
+    display: flex;
+    gap: 15px;
+}
+
+footer .footer-container .top-footer .footer-social-icons i{
+    color:#cccccc;
+    border: 1px solid #cccccc;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+footer .footer-container .top-footer .footer-social-icons i:hover{
+    color: white;
+    background-color: #0065E1;
+    border-color: #0065E1;
+}
+
+/* عمود النيوزلتر */
+footer .footer-container .top-footer .footer-newsletter{
+    max-width: 280px;
+}
+
+footer .footer-container .top-footer .footer-newsletter p{
+    color:#888888;
+    font-size: 15px;
+    line-height: 26px;
+    padding-bottom: 20px;
+}
+
+footer .footer-container .top-footer .newsletter-input{
+    display: flex;
+    background-color: white;
+    border: 1px solid #dddddd;
+}
+
+footer .footer-container .top-footer .newsletter-input input{
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 15px;
+    width: 100%;
+    color:#888888;
+}
+
+footer .footer-container .top-footer .newsletter-input button{
+    background-color: #0065E1;
+    border: none;
+    color: white;
+    width: 50px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+footer .footer-container .top-footer .newsletter-input button:hover{
+    background-color: #242429;
+}
+footer .footer-container .bottom-footer{
+    background-color:#0D1820;
+    display: flex;
+    justify-content: space-around;
+    padding: 30px 50px;
+}
+footer .footer-container .bottom-footer div p{
+    color:#888888;
+    font-size: 16px;
+    font-weight: 400;
+}
+footer .footer-container .bottom-footer div p span{
+    color: #0065E1;
+}
+footer .footer-container .bottom-footer div p span:hover{
+    cursor: pointer;
+}
+footer .footer-container .bottom-footer .footer-icons{
+    display: flex;
+    gap:20px
+}
+footer .footer-container .bottom-footer .footer-icons i{
+    color: white;
+    transition: all 0.5s;
+}
+footer .footer-container .bottom-footer .footer-icons i:hover{
+    color: #0065E1;
+}
+
+
+
+/* end of the footer section */
